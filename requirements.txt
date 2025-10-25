@@ -1,0 +1,13 @@
+streamlit>=1.33
+pandas
+numpy
+altair
+pydeck
+requests
+streamlit
+pandas
+numpy
+pyarrow
+plotly
+geopandas
+
